@@ -1,19 +1,19 @@
 class Bckt < Formula
   desc "bckt is an opinionated but flexible static site generator for blogs"
   homepage "https://github.com/vrypan/bckt"
-  version "0.8.2"
+  version "0.8.3"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/vrypan/bckt/releases/download/v0.8.2/bckt-aarch64-apple-darwin.tar.xz"
-    sha256 "3cf1cc202f293f3ab97610c3e8ce787ba506b77924cb65b98dbe37db28a7b8ac"
+    url "https://github.com/vrypan/bckt/releases/download/v0.8.3/bckt-aarch64-apple-darwin.tar.xz"
+    sha256 "48b87f81ec1f6d6983a72054d18a2c0abe0333552c32bd5a9a55072203a939b7"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/vrypan/bckt/releases/download/v0.8.2/bckt-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "63893809613d0bf7bf0c1fb54517ba2ab8b7298e2db31aeec2d9ba72f4816309"
+      url "https://github.com/vrypan/bckt/releases/download/v0.8.3/bckt-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "5648aeda7ba55bc637ee7d30d37b687a0aa589447f2ba1efd684a2db6e01de7e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/vrypan/bckt/releases/download/v0.8.2/bckt-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "5a3809d79b96c9c4b898373a073dd08d56c11f702e8bfd85ab976be06d46f0c4"
+      url "https://github.com/vrypan/bckt/releases/download/v0.8.3/bckt-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "3967ade1595dba50586da4da4cf5ec870715f94af752ce1b08e5caf008f9ff2b"
     end
   end
   license "MIT"
