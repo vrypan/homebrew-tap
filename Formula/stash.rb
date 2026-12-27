@@ -1,28 +1,28 @@
 class Stash < Formula
   desc "A local store for pipeline output and ad hoc file snapshots."
   homepage "https://github.com/vrypan/stash"
-  version "0.11.0"
+  version "0.12.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/vrypan/stash/releases/download/v0.11.0/stash-aarch64-macos.tar.xz"
-      sha256 "d9daffec46feeddc1710835571fdea48221006ee76874e6eb8999cd4b5537b85"
+      url "https://github.com/vrypan/stash/releases/download/v0.12.0/stash-aarch64-macos.tar.xz"
+      sha256 "d5d52c981fb7c5c2b6a5940f069272265823307465ee718f0e481fc43d9be2ac"
     end
     on_intel do
-      url "https://github.com/vrypan/stash/releases/download/v0.11.0/stash-x86_64-macos.tar.xz"
-      sha256 "a518f503e6a95bf1c0d8057a588001559ab8ba571aebaf6073b0796c88602f0f"
+      url "https://github.com/vrypan/stash/releases/download/v0.12.0/stash-x86_64-macos.tar.xz"
+      sha256 "e29e35d7325f8dad4c1960626d2ec1860a69bf18185dff3653fdd0f19c433e07"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/vrypan/stash/releases/download/v0.11.0/stash-aarch64-linux-gnu.tar.xz"
-      sha256 "eed2f5ef7c2b7c33522a631f252de4e7df8436d12688fb494b778e8482a2199e"
+      url "https://github.com/vrypan/stash/releases/download/v0.12.0/stash-aarch64-linux-gnu.tar.xz"
+      sha256 "0987f99efca95019181edcb7e6b8fc79a3818f1ca94281d2210eac89972072d2"
     end
     on_intel do
-      url "https://github.com/vrypan/stash/releases/download/v0.11.0/stash-x86_64-linux-gnu.tar.xz"
-      sha256 "06ff0ad4198a522279153de41d24f0603dec0780077a8dd38c423ec2a1db5172"
+      url "https://github.com/vrypan/stash/releases/download/v0.12.0/stash-x86_64-linux-gnu.tar.xz"
+      sha256 "2440085fff346f5571a05513e759f1868c4b04b19544cb3e2b522cc303fd1f61"
     end
   end
 
