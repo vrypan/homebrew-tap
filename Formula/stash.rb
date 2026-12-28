@@ -1,28 +1,28 @@
 class Stash < Formula
   desc "A local store for pipeline output and ad hoc file snapshots."
   homepage "https://github.com/vrypan/stash"
-  version "0.12.0"
+  version "0.12.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/vrypan/stash/releases/download/v0.12.0/stash-aarch64-macos.tar.xz"
-      sha256 "d5d52c981fb7c5c2b6a5940f069272265823307465ee718f0e481fc43d9be2ac"
+      url "https://github.com/vrypan/stash/releases/download/v0.12.1/stash-aarch64-macos.tar.xz"
+      sha256 "3b41244d05eac5be9d5ae63819cd91999f1803002fcbdfc350b86be51f6fa4db"
     end
     on_intel do
-      url "https://github.com/vrypan/stash/releases/download/v0.12.0/stash-x86_64-macos.tar.xz"
-      sha256 "e29e35d7325f8dad4c1960626d2ec1860a69bf18185dff3653fdd0f19c433e07"
+      url "https://github.com/vrypan/stash/releases/download/v0.12.1/stash-x86_64-macos.tar.xz"
+      sha256 "06a4c8fa9eb5fd9f27e8155cf5c662c84a8fba95cdb98123b694f1d1d54ef24d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/vrypan/stash/releases/download/v0.12.0/stash-aarch64-linux-gnu.tar.xz"
-      sha256 "0987f99efca95019181edcb7e6b8fc79a3818f1ca94281d2210eac89972072d2"
+      url "https://github.com/vrypan/stash/releases/download/v0.12.1/stash-aarch64-linux-gnu.tar.xz"
+      sha256 "b9ebcce0063174a13b3dfb201f2e5f3aa67d72d82ff711426430035ed2033f61"
     end
     on_intel do
-      url "https://github.com/vrypan/stash/releases/download/v0.12.0/stash-x86_64-linux-gnu.tar.xz"
-      sha256 "2440085fff346f5571a05513e759f1868c4b04b19544cb3e2b522cc303fd1f61"
+      url "https://github.com/vrypan/stash/releases/download/v0.12.1/stash-x86_64-linux-gnu.tar.xz"
+      sha256 "7b62a89d790f008930f6d8a574ce576cdc43a52c292e0c329871418d474876c7"
     end
   end
 
@@ -52,6 +52,7 @@ class Stash < Formula
     bin.install "stash"
     bin.install "stash-completion"
     bin.install "stash-bookmark"
+    bin.install "stash-context-tui"
     pkgshare.install "scripts" if Dir.exist?("scripts")
     (bash_completion/"stash").write Utils.safe_popen_read(bin/"stash-completion", "bash")
     (zsh_completion/"_stash").write Utils.safe_popen_read(bin/"stash-completion", "zsh")
