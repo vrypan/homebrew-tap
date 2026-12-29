@@ -109,13 +109,20 @@ Alternatively: `brew install vrypan/tap/<FORMULA>` or `brew install --cask vrypa
       <td style="border:1px solid #d0d7de; padding:6px 12px;"><small><a href="https://github.com/vrypan/stash">GitHub</a></small></td>
     </tr>
     <tr style="background:#ffffff;">
+      <td style="border:1px solid #d0d7de; padding:6px 12px; white-space:nowrap;"><small>stash-context</small></td>
+      <td style="border:1px solid #d0d7de; padding:6px 12px;"><small>Formula</small></td>
+      <td style="border:1px solid #d0d7de; padding:6px 12px;"><small>0.1.0</small></td>
+      <td style="border:1px solid #d0d7de; padding:6px 12px;"><small>Agent-agnostic skill, helper scripts, and TUI for parking conversation context in stash. <br><em>(Last updated: 2026-12-29)</em></small></td>
+      <td style="border:1px solid #d0d7de; padding:6px 12px;"><small><a href="https://github.com/vrypan/stash-context">GitHub</a></small></td>
+    </tr>
+    <tr style="background:#f6f8fa;">
       <td style="border:1px solid #d0d7de; padding:6px 12px; white-space:nowrap;"><small>statusbar</small></td>
       <td style="border:1px solid #d0d7de; padding:6px 12px;"><small>Formula</small></td>
       <td style="border:1px solid #d0d7de; padding:6px 12px;"><small>0.6.0</small></td>
       <td style="border:1px solid #d0d7de; padding:6px 12px;"><small>Status bar for any terminal <br><em>(Last updated: 2026-10-06)</em></small></td>
       <td style="border:1px solid #d0d7de; padding:6px 12px;"><small><a href="https://github.com/vrypan/statusbar">GitHub</a></small></td>
     </tr>
-    <tr style="background:#f6f8fa;">
+    <tr style="background:#ffffff;">
       <td style="border:1px solid #d0d7de; padding:6px 12px; white-space:nowrap;"><small>tj</small></td>
       <td style="border:1px solid #d0d7de; padding:6px 12px;"><small>Formula</small></td>
       <td style="border:1px solid #d0d7de; padding:6px 12px;"><small>0.8.0</small></td>
